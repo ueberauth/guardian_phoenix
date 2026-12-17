@@ -1,17 +1,17 @@
 # Guardian.Phoenix
 
-Integration of Guardian and Phoenix.
+> [!IMPORTANT]
+> **This repository has moved.** `guardian_phoenix` is now developed in the
+> [Guardian repository](https://github.com/ueberauth/guardian) at
+> [`extensions/guardian_phoenix`](https://github.com/ueberauth/guardian/tree/main/extensions/guardian_phoenix).
+> This repository is archived and no longer accepts issues or pull requests.
 
-## Installation
+The package is still published to Hex as [`guardian_phoenix`](https://hex.pm/packages/guardian_phoenix), so
+nothing changes for existing applications. Documentation lives at
+[hexdocs.pm/guardian_phoenix](https://hexdocs.pm/guardian_phoenix).
 
-```elixir
-def deps do
-  [
-    {:guardian_phoenix, "~> 2.0"}
-  ]
-end
-```
+- **Source:** [ueberauth/guardian/extensions/guardian_phoenix](https://github.com/ueberauth/guardian/tree/main/extensions/guardian_phoenix)
+- **Issues:** [ueberauth/guardian/issues](https://github.com/ueberauth/guardian/issues)
 
-## Documentation
-
-API documentation is available at [hexdocs/guardian_phoenix](https://hexdocs.pm/guardian_phoenix/Guardian.Phoenix.Socket.html)
+The full history of this repository was carried over, and release tags are
+available there as `guardian_phoenix-vX.Y.Z`.
